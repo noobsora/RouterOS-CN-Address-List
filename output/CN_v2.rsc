@@ -5170,7 +5170,6 @@
 :do { add address=167.179.34.0/24 list=CN } on-error={}
 :do { add address=167.189.0.0/16 list=CN } on-error={}
 :do { add address=167.220.244.0/22 list=CN } on-error={}
-:do { add address=168.76.254.0/24 list=CN } on-error={}
 :do { add address=168.98.35.230/32 list=CN } on-error={}
 :do { add address=168.98.35.232/32 list=CN } on-error={}
 :do { add address=168.160.0.0/16 list=CN } on-error={}
