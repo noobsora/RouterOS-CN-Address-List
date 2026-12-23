@@ -790,6 +790,7 @@
 :do { add address=43.255.200.0/21 list=CN } on-error={}
 :do { add address=43.255.208.0/21 list=CN } on-error={}
 :do { add address=43.255.224.0/22 list=CN } on-error={}
+:do { add address=43.255.229.0/24 list=CN } on-error={}
 :do { add address=43.255.230.0/23 list=CN } on-error={}
 :do { add address=43.255.232.0/22 list=CN } on-error={}
 :do { add address=43.255.244.0/22 list=CN } on-error={}
